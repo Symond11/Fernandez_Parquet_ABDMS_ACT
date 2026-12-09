@@ -8,7 +8,7 @@ Install Python 3.10 or later. In PowerShell, clone the repository and enter the 
 
 ```powershell
 git clone https://github.com/Symond11/Fernandez_Parquet_ABDMS_ACT.git
-cd Fernandez_Parquet_ABDMS_ACT\Fernandez_parquet
+cd .\Fernandez_parquet
 ```
 
 If you already cloned or downloaded the repository, open PowerShell in its inner `Fernandez_parquet` folder. You should see `app.py` and `requirements.txt` there.
