@@ -4,7 +4,16 @@ This Streamlit dashboard shows how website traffic changes over time and how oft
 
 ## Run locally
 
-Open PowerShell in the project folder containing `requirements.txt`. For first-time setup, use Python 3.10 or later and run:
+Install Python 3.10 or later. In PowerShell, clone the repository and enter the project folder:
+
+```powershell
+git clone https://github.com/Symond11/Fernandez_Parquet_ABDMS_ACT.git
+cd Fernandez_Parquet_ABDMS_ACT\Fernandez_parquet
+```
+
+If you already cloned or downloaded the repository, open PowerShell in its inner `Fernandez_parquet` folder. You should see `app.py` and `requirements.txt` there.
+
+Set up Python dependencies once:
 
 ```powershell
 python -m venv .venv
