@@ -1,8 +1,8 @@
-# Website Sessions Dashboard
+#  Website Sessions Dashboard ni Mondre Fernandez
 
 This Streamlit dashboard shows how website traffic changes over time and how often sessions include a purchase. Filter by date and device to explore daily traffic, browser usage, and purchase rates.
 
-## Run locally
+## Run locally 
 
 Install Python 3.10 or later. In PowerShell, clone the repository and enter the project folder:
 
